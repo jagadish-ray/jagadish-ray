@@ -118,40 +118,39 @@ Hello! I'm **Jagadish Ray**, a Computer Science Engineering student passionate a
 
 ---
 
+
+---
+
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=jagadish-ray&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=jagadish-ray\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="170" />
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jagadish-ray&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=jagadish-ray&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=jagadish-ray\&layout=compact\&theme=tokyonight\&hide_border=true)" height="170" />
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jagadish-ray&layout=compact&theme=tokyonight&hide_border=true)
 
-\<img src="[https://streak-stats.demolab.com?user=jagadish-ray&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=jagadish-ray\&theme=tokyonight\&hide_border=true)" width="70%" />
+![GitHub Streak](https://streak-stats.demolab.com?user=jagadish-ray&theme=tokyonight&hide_border=true)
 
-\</div>
+</div>
 
 ---
 
 ## 🌐 Connect With Me
 
-\<div align="center">
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/jagadish-ray-6536a5290/)
 
-\<a href="YOUR_LINKEDIN_URL"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:jagadish.ray.tech@gmail.com)
 
-\<a href="YOUR_TRYHACKME_URL"> \<img src="[https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge\&logo=tryhackme\&logoColor=white)" /> \</a>
-
-\<a href="mailto\:YOUR_EMAIL"> \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
-
-\</div>
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/jagadish-ray)
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### ⚡ Learn • Explore • Secure
 
-\<img src="[https://komarev.com/ghpvc/?username=jagadish-ray&label=Profile%20Views&color=blueviolet&style=flat](https://komarev.com/ghpvc/?username=jagadish-ray\&label=Profile%20Views\&color=blueviolet\&style=flat)" />
+![Profile Views](https://komarev.com/ghpvc/?username=jagadish-ray&label=Profile%20Views&color=blueviolet&style=flat)
 
 **Thanks for visiting my profile!** ⭐
 
-\</div>
+</div>
