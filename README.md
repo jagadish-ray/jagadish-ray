@@ -70,16 +70,6 @@ Hello! I'm **Jagadish Ray**, a Computer Science Engineering student passionate a
 ![OWASP](https://img.shields.io/badge/OWASP_Top_10-000000?style=for-the-badge&logo=owasp&logoColor=white) ![VAPT](https://img.shields.io/badge/VAPT-DC143C?style=for-the-badge) ![Web Security](https://img.shields.io/badge/Web_Security-1565C0?style=for-the-badge) ![Network Security](https://img.shields.io/badge/Network_Security-008577?style=for-the-badge) ![CTF](https://img.shields.io/badge/CTF-6A1B9A?style=for-the-badge)
 
 
-### 📚 Security Knowledge
-
-- OWASP Top 10
-- Vulnerability Assessment & Penetration Testing
-- Web Application Security
-- Network Security
-- Linux Fundamentals
-- SQL Injection and XSS
-- Authentication and Access Control
-
 
 ## 💼 Experience
 
