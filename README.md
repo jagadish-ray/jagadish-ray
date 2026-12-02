@@ -1,14 +1,13 @@
-\<!-- Animated Header -->
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Jagadish%20Ray&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20Cybersecurity%20Analyst&descAlignY=55&descSize=18](https://capsule-render.vercel.app/api?type=waving\&color=0:0f2027,50:203a43,100:2c5364\&height=200\&section=header\&text=Jagadish%20Ray\&fontSize=45\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35\&desc=Aspiring%20Cybersecurity%20Analyst\&descAlignY=55\&descSize=18)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Jagadish%20Ray&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20Cybersecurity%20Analyst&descAlignY=55&descSize=18" width="100%" />
 
-\<h3>🔐 Cybersecurity | VAPT | Ethical Hacking | Blue Team\</h3>
+<h3>🔐 Cybersecurity | VAPT | Ethical Hacking | Blue Team</h3>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Aspiring+Cybersecurity+Analyst;Exploring+Web+Application+Security;Learning+Vulnerability+Research;Breaking+Things+to+Understand+Security](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&duration=3000\&pause=1000\&color=00F7FF\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+GitHub+Profile!;Aspiring+Cybersecurity+Analyst;Exploring+Web+Application+Security;Learning+Vulnerability+Research;Breaking+Things+to+Understand+Security)!" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Aspiring+Cybersecurity+Analyst;Exploring+Web+Application+Security;Learning+Vulnerability+Research" />
 
-\</div>
+</div>
 
 ---
 
