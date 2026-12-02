@@ -30,7 +30,6 @@ Hello! I'm **Jagadish Ray**, a Computer Science Engineering student passionate a
 | Qualification                         | Institution                          | Status |
 | ------------------------------------- | ------------------------------------ | ------ |
 | B.Tech – Computer Science Engineering | GITA Autonomous College, Bhubaneswar | 2027   |
-| ------------------------------------- | ------------------------------------ | ------ |
 | Advance Diploma in Cybersecurity      | ISOEH , Bhubaneswar                  | 2027   |
 ---
 
