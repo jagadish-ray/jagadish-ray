@@ -33,29 +33,40 @@ Hello! I'm **Jagadish Ray**, a Computer Science Engineering student passionate a
 
 ---
 
+
 ## 🛠️ Tech Arsenal
 
-### Programming & Scripting
+### 💻 Programming & Scripting
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,c,java,js](https://skillicons.dev/icons?i=python,c,java,js)" />
-\</p>
+![Python](https://skillicons.dev/icons?i=python)
+![C](https://skillicons.dev/icons?i=c)
+![Java](https://skillicons.dev/icons?i=java)
+![JavaScript](https://skillicons.dev/icons?i=js)
 
-### Cybersecurity & Operating Systems
+### 🐧 Cybersecurity & Operating Systems
 
-\<p> \<img src="[https://skillicons.dev/icons?i=kali,linux,windows](https://skillicons.dev/icons?i=kali,linux,windows)" /> \</p>
+![Kali Linux](https://skillicons.dev/icons?i=kali)
+![Linux](https://skillicons.dev/icons?i=linux)
+![Windows](https://skillicons.dev/icons?i=windows)
 
-### Security Tools
+### 🔐 Security Tools
 
-\<p> \<img src="[https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge\&logo=burpsuite\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Nmap-214478?style=for-the-badge](https://img.shields.io/badge/Nmap-214478?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge\&logo=wireshark\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge)" /> \</p>
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-214478?style=for-the-badge)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge)
 
-### Web Development & Database
+### 🌐 Web Development & Database
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,js,mysql,git,github,vscode](https://skillicons.dev/icons?i=html,css,js,mysql,git,github,vscode)" />
-\</p>
+![HTML](https://skillicons.dev/icons?i=html)
+![CSS](https://skillicons.dev/icons?i=css)
+![JavaScript](https://skillicons.dev/icons?i=js)
+![MySQL](https://skillicons.dev/icons?i=mysql)
+![Git](https://skillicons.dev/icons?i=git)
+![GitHub](https://skillicons.dev/icons?i=github)
+![VS Code](https://skillicons.dev/icons?i=vscode)
 
-### Security Knowledge
+### 📚 Security Knowledge
 
 - OWASP Top 10
 - Vulnerability Assessment & Penetration Testing
@@ -65,7 +76,6 @@ Hello! I'm **Jagadish Ray**, a Computer Science Engineering student passionate a
 - SQL Injection and XSS
 - Authentication and Access Control
 
----
 
 ## 💼 Experience
 
