@@ -121,17 +121,15 @@ Hello! I'm **Jagadish Ray**, a Computer Science Engineering student passionate a
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jagadish-ray&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jagadish-ray&layout=compact&theme=tokyonight&hide_border=true)
-
 ![GitHub Streak](https://streak-stats.demolab.com?user=jagadish-ray&theme=tokyonight&hide_border=true)
 
 </div>
+
 
 ---
 
