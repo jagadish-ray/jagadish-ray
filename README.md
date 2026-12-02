@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Jagadish%20Ray&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20Cybersecurity%20Analyst&descAlignY=55&descSize=18" width="100%" />
 
-<h3>🔐 Cybersecurity | VAPT | Ethical Hacking | Blue Team</h3>
+<h3>Cybersecurity | VAPT | Ethical Hacking | Blue Team</h3>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Aspiring+Cybersecurity+Analyst;Exploring+Web+Application+Security;Learning+Vulnerability+Research" />
 
@@ -34,37 +34,41 @@ Hello! I'm **Jagadish Ray**, a Computer Science Engineering student passionate a
 ---
 
 
-## 🛠️ Tech Arsenal
 
-### 💻 Programming & Scripting
+## 🛠️ TECH ARSENAL
 
-![Python](https://skillicons.dev/icons?i=python)
-![C](https://skillicons.dev/icons?i=c)
-![Java](https://skillicons.dev/icons?i=java)
-![JavaScript](https://skillicons.dev/icons?i=js)
+### 💻 Programming & Development
 
-### 🐧 Cybersecurity & Operating Systems
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-![Kali Linux](https://skillicons.dev/icons?i=kali)
-![Linux](https://skillicons.dev/icons?i=linux)
-![Windows](https://skillicons.dev/icons?i=windows)
+### 🐧 Operating Systems & Platforms
 
-### 🔐 Security Tools
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-214478?style=for-the-badge)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge)
+### 🔐 Network Scanning & Reconnaissance
 
-### 🌐 Web Development & Database
+![Nmap](https://img.shields.io/badge/Nmap-214478?style=for-the-badge) ![Netdiscover](https://img.shields.io/badge/Netdiscover-008080?style=for-the-badge) ![Shodan](https://img.shields.io/badge/Shodan-EF3B2D?style=for-the-badge) ![Censys](https://img.shields.io/badge/Censys-222222?style=for-the-badge) ![Subfinder](https://img.shields.io/badge/Subfinder-6C3483?style=for-the-badge) ![Nikto](https://img.shields.io/badge/Nikto-444444?style=for-the-badge) ![Dirbuster](https://img.shields.io/badge/DirBuster-795548?style=for-the-badge)
 
-![HTML](https://skillicons.dev/icons?i=html)
-![CSS](https://skillicons.dev/icons?i=css)
-![JavaScript](https://skillicons.dev/icons?i=js)
-![MySQL](https://skillicons.dev/icons?i=mysql)
-![Git](https://skillicons.dev/icons?i=git)
-![GitHub](https://skillicons.dev/icons?i=github)
-![VS Code](https://skillicons.dev/icons?i=vscode)
+### 🛡️ Web Application Security & Exploitation
+
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white) ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge) ![SQLmap](https://img.shields.io/badge/SQLmap-CC0000?style=for-the-badge) ![SearchSploit](https://img.shields.io/badge/SearchSploit-333333?style=for-the-badge) ![BeEF](https://img.shields.io/badge/BeEF-8B0000?style=for-the-badge)
+
+### 🔑 Password Attacks & Network Security
+
+![Hydra](https://img.shields.io/badge/Hydra-8B0000?style=for-the-badge) ![John the Ripper](https://img.shields.io/badge/John_the_Ripper-444444?style=for-the-badge) ![CrackMapExec](https://img.shields.io/badge/CrackMapExec-555555?style=for-the-badge) ![Ettercap](https://img.shields.io/badge/Ettercap-00695C?style=for-the-badge)
+
+### 📡 Traffic Analysis & Security Monitoring
+
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white) ![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white) ![SIEM](https://img.shields.io/badge/SIEM-005571?style=for-the-badge) ![Nessus](https://img.shields.io/badge/Nessus-00A88F?style=for-the-badge)
+
+### 🔬 Digital Forensics & Investigation
+
+![Autopsy](https://img.shields.io/badge/Autopsy-263238?style=for-the-badge) ![ExifTool](https://img.shields.io/badge/ExifTool-607D8B?style=for-the-badge)
+
+### 🎯 Cybersecurity Knowledge
+
+![OWASP](https://img.shields.io/badge/OWASP_Top_10-000000?style=for-the-badge&logo=owasp&logoColor=white) ![VAPT](https://img.shields.io/badge/VAPT-DC143C?style=for-the-badge) ![Web Security](https://img.shields.io/badge/Web_Security-1565C0?style=for-the-badge) ![Network Security](https://img.shields.io/badge/Network_Security-008577?style=for-the-badge) ![CTF](https://img.shields.io/badge/CTF-6A1B9A?style=for-the-badge)
+
 
 ### 📚 Security Knowledge
 
@@ -133,15 +137,11 @@ Hello! I'm **Jagadish Ray**, a Computer Science Engineering student passionate a
 
 ---
 
-## 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/jagadish-ray-6536a5290/)
+## 🌐 CONNECT WITH ME
 
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:jagadish.ray.tech@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jagadish-ray-6536a5290/) [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jagadish.ray.tech@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jagadish-ray) [![Medium](https://img.shields.io/badge/Medium-Follow-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@jagadish.ray.tech)
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/jagadish-ray)
-
----
 
 <div align="center">
 
